@@ -1,21 +1,21 @@
-Just briefly want to explain here which direction this Repository is planned to go:
+# Just briefly want to explain here which direction this Repository is planned to go:
 
-WallpaperCrawler:
+## WallpaperCrawler:
 -Should return dimensions of each particular wallpaper
 -Should return a HashValue for Deduplication (possibly deduplication already happens internally)
 -Should optionally use some FaceRecognition to deliver matching Names on persons in the wallpaper
    (currently planned via Azure FaceApi)
 
-FaceApi:
+## FaceApi:
 -Should deliver some ways to be trained, mapping persons to names.
 
-Filter:
+## Filter:
 -Should provide some multilayer filter to filter Wallpapers down to Categorys, Ratios, possibly Persons etc.
 
--Downloader
+## -Downloader
 -Should provide functionality to download wanted Wallpapers using above Filtering option.
 
-WallpaperSetter:
+## WallpaperSetter:
 -Should provide functionallity to set individual Wallpapers on available screens
    (this sounds quite easy, but currently only planned for Win10 / Win7 does have some weird behaviour with coordinate system)
 
