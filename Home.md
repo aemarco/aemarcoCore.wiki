@@ -6,13 +6,16 @@
 -Should optionally use some FaceRecognition to deliver matching Names on persons in the wallpaper
    (currently planned via Azure FaceApi)
 
+## PersonCrawler:
+-Should gather information about People from various websites (similar to WallpaperCrawling)
+
 ## FaceApi:
 -Should deliver some ways to be trained, mapping persons to names.
 
 ## Filter:
 -Should provide some multilayer filter to filter Wallpapers down to Categorys, Ratios, possibly Persons etc.
 
-## -Downloader
+## Downloader:
 -Should provide functionality to download wanted Wallpapers using above Filtering option.
 
 ## WallpaperSetter:
