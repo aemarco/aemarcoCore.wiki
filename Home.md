@@ -9,7 +9,7 @@
 ## PersonCrawler:
 -Should gather information about People from various websites (similar to WallpaperCrawling)
 
-## FaceApi:
+## FaceApi: (will be in a seperate project)
 -Should deliver some ways to be trained, mapping persons to names.
 
 ## Filter:
