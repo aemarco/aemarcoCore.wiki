@@ -19,6 +19,5 @@
 -Should provide functionality to download wanted Wallpapers using above Filtering option.
 
 ## WallpaperSetter:
--Should provide functionallity to set individual Wallpapers on available screens
-   (this sounds quite easy, but currently only planned for Win10 / Win7 does have some weird behaviour with coordinate system)
+-Improvements are planned for better control.
 
